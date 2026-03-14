@@ -1,0 +1,36 @@
+# Terraform files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform variables (often contain secrets)
+*.tfvars
+*.tfvars.json
+
+# Terraform lock backup
+.terraform.lock.hcl
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Node modules (if Node app used)
+node_modules/
+
+# Jenkins temporary files
+.jenkins/
