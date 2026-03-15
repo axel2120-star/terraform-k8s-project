@@ -4,11 +4,10 @@ pipeline {
     stages {
 
         stage('Clone Repository') {
-            steps {
-                git 'https://github.com/axel2120-star/terraform-k8s-project'
-            }
-        }
-
+    steps {
+        git branch: 'main', url: 'https://github.com/axel2120-star/terraform-k8s-project.git'
+    }
+}
         stage('Terraform Init') {
             steps {
                 sh 'terraform init'
