@@ -16,9 +16,10 @@ pipeline {
 
         stage('Terraform Apply') {
             steps {
-                sh 'terraform apply -auto-approve'
+                sh 'terraform apply -auto-approve -parallelism=10'
             }
         }
+        
 
         stage('Deploy Kubernetes App') {
             steps {
