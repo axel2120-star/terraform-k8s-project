@@ -5,7 +5,7 @@ pipeline {
 
         stage('Clone Repository') {
             steps {
-                git 'https://github.com/your-username/terraform-k8s-project.git'
+                git 'https://github.com/axel2120-star/terraform-k8s-project'
             }
         }
 
